@@ -1,4 +1,4 @@
-Module Blackjack (Main)
+Module player
 
 ***
 
@@ -8,12 +8,12 @@ Purpose of Module -
 
 Place in Hierarchy - 
 
-![image](https://user-images.githubusercontent.com/79123947/206788207-8836f53e-a908-49be-8ade-4f48ffab24ee.png)
+![image](https://user-images.githubusercontent.com/79123947/206789268-5a264753-52ca-4530-8165-68cb55ae52ad.png)
 
 ***
 
 Inputs and Outputs - 
 
-![image](https://user-images.githubusercontent.com/79123947/206788319-6b62996c-10cf-41c2-b33c-9451d71f561d.png)
+![image](https://user-images.githubusercontent.com/79123947/206789169-56172ebd-cfbf-4a21-8855-8ecc9b52bd76.png)
 
 ***
