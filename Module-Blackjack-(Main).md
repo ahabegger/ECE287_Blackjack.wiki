@@ -1,7 +1,3 @@
-Module Blackjack (Main)
-
-***
-
 Purpose of Module -
 
 The purpose of the Blackjack Module is fourfold: 
