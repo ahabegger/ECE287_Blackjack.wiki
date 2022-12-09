@@ -8,7 +8,7 @@ ECE 287 Digital System Design
 
 Revised Proposal
 
-**Goal: Atari 2600 Blackjack Clone**
+### **Goal: Atari 2600 Blackjack Clone**
 
 ***
 
