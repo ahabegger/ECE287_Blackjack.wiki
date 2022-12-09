@@ -22,3 +22,7 @@ Our project is an iteration of blackjack on the DE2-115 board in a way similar t
 # Conclusion
 
 Through the use of a finite state machine, we were able to create a fully functioning version of blackjack that was accessible through the use of the Altera DE2-115 board. This program incorporated multiple forms of state handling as well as a linear feedback shift register and multiple methods to form a complex function that achieved the end goal of a functioning game.
+
+# Citation
+
+Credit to Doctor Jamieson for the linear feedback shift register used within random.v (On Canvas Site)
