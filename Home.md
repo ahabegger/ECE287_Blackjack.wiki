@@ -18,3 +18,7 @@ Our project is an iteration of blackjack on the DE2-115 board in a way similar t
 # Hierarchy
 
 ![image](https://user-images.githubusercontent.com/79123947/206788001-53a941ae-0d69-44e2-9b89-03bb6fe48af7.png)
+
+# Conclusion
+
+Through the use of a finite state machine, we were able to create a fully functioning version of blackjack that was accessible through the use of the Altera DE2-115 board. This program incorporated multiple forms of state handling as well as a linear feedback shift register and multiple methods to form a complex function that achieved the end goal of a functioning game.
