@@ -16,7 +16,7 @@ Starting with the FSM which includes 24 states. The FSM includes 3 always blocks
 
 ### Display Modules
 
-Now we have the three Display module calls. The first display module call is of four_decimal_vals and its purpose is to display the total money. The second display module call is of two_decimal_vals and its purpose is to display the display1 variable (See 'Control the Display Toggle' Section). The third display module call is of two_decimal_vals and its purpose is to display the display2 variable (See 'Control the Display Toggle' Section). 
+Now we have the three Display module calls. The first display module call is of four_decimal_vals and its purpose is to display the total money. The second display module call is of two_decimal_vals and its purpose is to display the display1 variable (See 'Display Toggle' Section). The third display module call is of two_decimal_vals and its purpose is to display the display2 variable (See 'Display Toggle' Section). 
 
 ![image](https://user-images.githubusercontent.com/79123947/206795374-4abec2f4-448e-4277-ad4b-1ec0f3aa8880.png)
 
