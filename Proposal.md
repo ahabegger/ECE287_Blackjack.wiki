@@ -8,9 +8,9 @@ ECE 287 Digital System Design
 
 Revised Proposal
 
-### **Goal: Atari 2600 Blackjack Clone**
-
 ***
+
+## **Goal: Atari 2600 Blackjack Clone**
 
 Our proposed project is to recreate blackjack on the DE2-115 board in a way similar to
 that of the Atari 2600 blackjack game. This will be done through Verilog code, with the display
@@ -30,7 +30,7 @@ the game will self-terminate.
 ***
 
 
-Plan of Accomplishment
+## **Plan of Accomplishment**
 Steps Module Designs
 
 1. Establish output to the DE2-115
