@@ -1,5 +1,7 @@
 # **Purpose of Module**
 
+Dealer.v is the module responsible for storage of the dealer card values and determining if the requirements for blackjack have been met.
+
 # **Place in Hierarchy**
 
 ![image](https://user-images.githubusercontent.com/79123947/206789032-1c17392c-3551-4501-ad33-afff553a9953.png)
