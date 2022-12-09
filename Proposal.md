@@ -1,9 +1,16 @@
 Alexander Habegger & Jake Hawkins
+
 Doctor Peter Jamieson
+
 ECE 287 Digital System Design
+
 3 November 2022
+
 Revised Proposal
-Goal: Atari 2600 Blackjack Clone
+
+**Goal: Atari 2600 Blackjack Clone**
+
+***
 
 Our proposed project is to recreate blackjack on the DE2-115 board in a way similar to
 that of the Atari 2600 blackjack game. This will be done through Verilog code, with the display
