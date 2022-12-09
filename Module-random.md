@@ -1,12 +1,8 @@
-Module random
+# Purpose of Module
 
 ***
 
-Purpose of Module -
-
-***
-
-Place in Hierarchy - 
+# Place in Hierarchy
 
 (Called by dealer module)
 
@@ -18,7 +14,7 @@ Place in Hierarchy -
 
 ***
 
-Inputs and Outputs - 
+# Inputs and Outputs
 
 ![image](https://user-images.githubusercontent.com/79123947/206789461-d118ecb7-7cf9-42c3-8cd5-83a4ca37173a.png)
 
