@@ -1,6 +1,6 @@
 # **Purpose of Module**
 
-The purpose of the Blackjack Module is fourfold: 
+This module acts as the top level module and facilitates the function of the program. The purpose of the Blackjack Module is fourfold: 
 
 (1) Operate the FSM
 
