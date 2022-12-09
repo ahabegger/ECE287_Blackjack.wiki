@@ -7,7 +7,13 @@ Our project is an iteration of blackjack on the DE2-115 board in a way similar t
 
 # Model Descriptions Pages
 
+* [Module Blackjack](https://github.com/ahabegger/ECE287_Blackjack/wiki/Module-Blackjack)
 
+* [Module Dealer](https://github.com/ahabegger/ECE287_Blackjack/wiki/Module-Dealer)
+
+* [Module Player](https://github.com/ahabegger/ECE287_Blackjack/wiki/Module-Player)
+
+* [Module Random](https://github.com/ahabegger/ECE287_Blackjack/wiki/Module-Random)
 
 # Hierarchy
 
