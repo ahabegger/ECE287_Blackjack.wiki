@@ -8,8 +8,6 @@ ECE 287 Digital System Design
 
 Revised Proposal
 
-***
-
 ## **Goal**
 
 Our proposed project is to recreate blackjack on the DE2-115 board in a way similar to
