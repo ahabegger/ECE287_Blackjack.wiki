@@ -12,7 +12,7 @@ Our project is an iteration of blackjack on the DE2-115 board in a way similar t
 
 ![ECE Project Description](https://user-images.githubusercontent.com/79123947/206819759-775535af-ae72-4a19-b168-4079f27302d8.jpg)
 
-> Note that the two pairs of seven segment displays are toggled by pressing Toggle Display button
+> Note that the two pairs of seven segment displays are toggled by pressing Display Toggle button
 
 # Module Descriptions
 
