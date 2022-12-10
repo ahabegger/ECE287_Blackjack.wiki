@@ -10,7 +10,7 @@ Revised Proposal
 
 ***
 
-## **Goal: Atari 2600 Blackjack Clone**
+## **Goal**
 
 Our proposed project is to recreate blackjack on the DE2-115 board in a way similar to
 that of the Atari 2600 blackjack game. This will be done through Verilog code, with the display
