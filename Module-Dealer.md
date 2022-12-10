@@ -5,6 +5,7 @@ Dealer.v is the module responsible for storage of the dealer card values and det
 # Card Logic
 	
 > Card_code % 13 + 1 == card_value
+>
 > Aces = 1
 
 Suit Order : Hearts, Diamonds, Clubs, Spades
