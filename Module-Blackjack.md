@@ -2,7 +2,7 @@
 
 This module acts as the top level module and facilitates the function of the program. The purpose of the Blackjack Module is fourfold: 
 
-(1) Operate the FSM
+(1) Operate the Finite State Machine
 
 (2) Call the Display Modules (four_decimal_vals, two_decimal_vals)
 
@@ -10,7 +10,7 @@ This module acts as the top level module and facilitates the function of the pro
 
 (4) Control the Display Toggle
 
-### FSM
+### Finite State Machine
 
 Starting with the FSM which includes 24 states. The FSM includes 3 always blocks as used in class. The first always block handles the next-state protocols. An example of this is the BET state which includes an if statement with the condition of !key4 & bet > 16'd0 and the code executed if the condition is true is NS = C_2_WAIT and if false is NS = BET. See Home page for the state diagram that shows more next-state protocols. Below is an example of the next state module described above and some other examples: 
 
