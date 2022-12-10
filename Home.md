@@ -60,4 +60,8 @@ Total pins = 87 / 529 ( 16 % )
 
 ## Citation
 
-Credit to Doctor Jamieson for the linear feedback shift register used within random.v (On Canvas Site)
+Credit to Doctor Jamieson for the linear feedback shift register used within random.v (On Canvas Site 'FILES/CASE_STUDY/RANDOM_NUMBER_GENERATOR')
+> https://miamioh.instructure.com/courses/173147/files/folder/CASE_STUDY/RANDOM_NUMBER_GENERATOR
+
+![image](https://user-images.githubusercontent.com/79123947/206822203-aa4b1e31-59d9-44dd-ab94-a44c40fc777b.png)
+> Picture of Doctor Jamieson Code
