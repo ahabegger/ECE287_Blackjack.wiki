@@ -32,7 +32,7 @@ The third purpose is the Card Logic modules calls of player and dealer. The play
 
 ### Display Toggle
 
-The last purpose of the Blackjack module is to 
+The last purpose of the Blackjack module is to toggle what is displayed by the two pairs of seven segment displays. When KEY3 is held down then the first pair displays the Dealers hand value and the second pair displays the Players hand value. When KEY3 is not held down then the first pair displays the current state and the second pair displays the bet amount.
 
 # **Place in Hierarchy**
 
