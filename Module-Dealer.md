@@ -1,6 +1,6 @@
 # **Purpose of Module**
 
-Dealer.v is the module responsible for storage of the dealer card values and determining if the requirements for blackjack have been met.
+Dealer.v is the module responsible for storage of the dealer card values and determining if the requirements for blackjack have been met. Also calls the random module to receive a set of five random cards.
 
 # Card Logic
 	
