@@ -1,6 +1,6 @@
 # Purpose of Module
 
-Player.v is responsible for storing the values of the drawn cards and then determining if they meet the requirements for blackjack each time around.
+Player.v is responsible for storing the values of the drawn cards and then determining if they meet the requirements for blackjack each time around. Also calls the random module to receive a set of five random cards.  
 
 # Card Logic
 	
