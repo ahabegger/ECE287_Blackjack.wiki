@@ -24,11 +24,11 @@ Suit Order : Hearts, Diamonds, Clubs, Spades
 	
 8'd51 - King (Spades)
 
-More Logic for Card Values:	
+> More Logic for Card Values:	
 
-- Card_code % 13 + 1 == card_value
+> - Card_code % 13 + 1 == card_value
 
-- Aces = 1
+> - Aces = 1
 
 # **Place in Hierarchy**
 
