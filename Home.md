@@ -16,6 +16,8 @@ Our project is an iteration of blackjack on the DE2-115 board in a way similar t
 
 # Module Descriptions
 
+There are seven modules contained within the project. Click on the links below to learn more about the inner workings of each main module.
+
 ## Module List
 
 * [Module Blackjack](https://github.com/ahabegger/ECE287_Blackjack/wiki/Module-Blackjack)
