@@ -24,10 +24,6 @@ every 20 games. Finally, players will start with 200 credits and can wager a spe
 the player either “breaks the bank” by reaching 1000 credits or reaches 0 credits, in both cases
 the game will self-terminate.
 
-
-***
-
-
 ## **Plan of Accomplishment**
 Steps Module Designs
 
