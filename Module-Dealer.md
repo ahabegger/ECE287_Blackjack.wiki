@@ -4,6 +4,10 @@ Dealer.v is the module responsible for storage of the dealer card values and det
 
 # Card Logic
 	
+> Card_code % 13 + 1 == card_value
+>
+> Aces = 1
+
 Suit Order : Hearts, Diamonds, Clubs, Spades
 	
 8'd0 - Ace (Hearts)
@@ -21,12 +25,6 @@ Suit Order : Hearts, Diamonds, Clubs, Spades
 8'd39 - Ace (Spades)
 	
 8'd51 - King (Spades)
-
-> More Logic for Card Values:	
->
-> Card_code % 13 + 1 == card_value
->
-> Aces = 1
 
 # **Place in Hierarchy**
 
