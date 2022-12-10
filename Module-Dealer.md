@@ -3,8 +3,6 @@
 Dealer.v is the module responsible for storage of the dealer card values and determining if the requirements for blackjack have been met.
 
 # Card Logic
-
-Defining Card Logic (1-52)
 	
 Suit Order : Hearts, Diamonds, Clubs, Spades
 	
