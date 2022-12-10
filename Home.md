@@ -46,7 +46,7 @@ There are seven modules contained within the project. Click on the links below t
 
 # Conclusion
 
-Through the use of a finite state machine, we were able to create a fully functioning version of blackjack that was accessible through the use of the Altera DE2-115 board. This program incorporated multiple forms of state handling as well as a linear feedback shift register and multiple methods to form a complex function that achieved the end goal of a functioning game. In summary, we have included in this report the background on blackjack, a product description, a state diagram, a product image, citation (below this), project statistics (below this), and major module descriptions
+Through the use of a finite state machine, we were able to create a fully functioning version of blackjack that was accessible through the use of the Altera DE2-115 board. This program incorporated multiple forms of state handling as well as a linear feedback shift register and multiple methods to form a complex function that achieved the end goal of a functioning game. In summary, we have included in this report the background on blackjack, a product description, a state diagram, a product image, citation (below this), project statistics (below this), and major module descriptions.
 
 ## Project Statistics
 
