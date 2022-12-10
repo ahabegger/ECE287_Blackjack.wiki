@@ -8,7 +8,9 @@ Dealer.v is the module responsible for storage of the dealer card values and det
 >
 > Aces = 1
 
-Suit Order : Hearts, Diamonds, Clubs, Spades
+**Suit Order:** Hearts, Diamonds, Clubs, Spades
+
+**Examples:**
 	
 8'd0 - Ace (Hearts)
 
