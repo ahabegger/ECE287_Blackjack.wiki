@@ -9,6 +9,8 @@ Our project is an iteration of blackjack on the DE2-115 board in a way similar t
 # State Diagram
 
 ![State_Diagram](https://user-images.githubusercontent.com/79123947/206821370-9480b505-d48f-430d-86c7-002ef6c1e4a3.jpg)
+> Note that the State Diagram does not include input waiting states in order to increase clarity
+
 
 # Product Image
 
