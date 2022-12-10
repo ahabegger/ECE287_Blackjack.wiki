@@ -24,11 +24,11 @@ Our project is an iteration of blackjack on the DE2-115 board in a way similar t
 
 * [Module Random](https://github.com/ahabegger/ECE287_Blackjack/wiki/Module-Random)
 
-* Module two_decimal_vals
+* Module Two Decimal Vals
 
-* Module four_decimal_vals
+* Module Four Decimal Vals
 
-* Module seven_segment
+* Module Seven Segment
 
 ## Hierarchy
 
